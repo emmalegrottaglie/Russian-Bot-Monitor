@@ -11,3 +11,7 @@ This repo holds the canonical copy of the terminal design system shared with Wea
 - Exception for the coded-communities catalogue (docs/CODED-COMMUNITIES.md): per-community aggregates may also be stored, namely counts of commenters shared between two communities and counts of glossary terms per community. They must never let an individual be identified: no usernames, no per-user rows, no pair counts below 10 commenters.
 - Exception for named public figures (Emma, 16 November 2026): a short, hand-picked list of public accounts may be tracked by name, to measure how often they post transphobic or transphobic-coded language. Only people with a public role (politicians, officials, platform owners, media figures) or accounts that post as a public brand or outlet qualify, never private individuals. Each entry in `config/sources.toml` needs the reason it was picked and a checked source. Counts only: posts matching the terms and the account's total posts per hour. Never store their post text, and never collect anything about the accounts that reply to, follow or repost them.
 - Tests: `python -m pytest`.
+
+## Documentation
+
+When anything is edited, update all affected documentation in the same change: code comments, README, docs/, config comments, and any site copy that describes the changed behaviour. Do not leave docs describing the old behaviour.
