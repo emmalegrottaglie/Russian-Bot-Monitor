@@ -15,7 +15,9 @@
    "ci95": [
     0.838,
     0.979
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "autogynephilia",
@@ -29,7 +31,9 @@
    "ci95": [
     0.71,
     0.915
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "gender ideology",
@@ -43,7 +47,9 @@
    "ci95": [
     0.501,
     0.759
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "transgenderism",
@@ -57,7 +63,9 @@
    "ci95": [
     0.619,
     0.854
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "trans/transgender ideology",
@@ -71,7 +79,9 @@
    "ci95": [
     0.641,
     0.87
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "super straight",
@@ -85,7 +95,9 @@
    "ci95": [
     0.004,
     0.116
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "womanface",
@@ -99,7 +111,9 @@
    "ci95": [
     0.664,
     0.885
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "Trantifa",
@@ -113,7 +127,9 @@
    "ci95": [
     0.738,
     0.93
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "adult human female",
@@ -127,7 +143,9 @@
    "ci95": [
     0.704,
     0.913
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "biological male/man",
@@ -141,7 +159,9 @@
    "ci95": [
     0.733,
     0.929
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "trans agenda",
@@ -155,7 +175,9 @@
    "ci95": [
     0.562,
     0.809
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "groomer",
@@ -169,7 +191,9 @@
    "ci95": [
     0.056,
     0.238
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "men in women's sports",
@@ -183,7 +207,9 @@
    "ci95": [
     0.583,
     0.825
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "trans/gender cult",
@@ -197,7 +223,9 @@
    "ci95": [
     0.738,
     0.93
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "child mutilation",
@@ -211,7 +239,9 @@
    "ci95": [
     0.67,
     0.888
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "social contagion",
@@ -225,7 +255,9 @@
    "ci95": [
     0.302,
     0.578
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "trans shooter",
@@ -239,7 +271,9 @@
    "ci95": [
     0.348,
     0.615
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "tranny",
@@ -253,7 +287,9 @@
    "ci95": [
     0.693,
     0.909
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "transing kids",
@@ -267,7 +303,9 @@
    "ci95": [
     0.648,
     0.872
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "gender critical",
@@ -281,7 +319,9 @@
    "ci95": [
     0.208,
     0.458
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "rare slurs and memes (pooled)",
@@ -295,7 +335,9 @@
    "ci95": [
     0.348,
     0.615
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "troon(s) (tracked)",
@@ -309,7 +351,9 @@
    "ci95": [
     0.699,
     0.911
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "no such thing as (a) trans (tracked)",
@@ -323,7 +367,9 @@
    "ci95": [
     0.865,
     0.989
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   },
   {
    "term": "you will never be a (real) woman (tracked)",
@@ -337,7 +383,20 @@
    "ci95": [
     0.692,
     0.902
-   ]
+   ],
+   "human_verified": false,
+   "coding": "AI subagent"
   }
+ ],
+ "coding": "AI subagents (four Claude subagents), not human coders",
+ "human_verified": false,
+ "provisional": true,
+ "status": "provisional: AI-coded only; not human-verified",
+ "limitations": [
+  "Coding was done by AI subagents, not human annotators.",
+  "Only 'troon(s)' was independently re-coded (39 of 47, same result).",
+  "n is about 50 posts per term, so intervals are wide.",
+  "Coders disagreed on one rule (news-style headlines and AI-assistant replies), moving some terms by up to about 12 points.",
+  "Precision weights must not be treated as settled measurements until human double-coding agrees."
  ]
 }
