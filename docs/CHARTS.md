@@ -19,7 +19,7 @@ These apply to every chart, current and future.
 - **Show everything, or say what was left out.** No chart picks its communities by how dramatic they look. A chart that shows a subset says which subset and why.
 - **Same baseline everywhere.** "Index 100" always means the series' mean over the pre-strike reference period (`[analysis] reference_start` to `reference_end`). "Change after a strike" always means the event-study comparison: the same weekday and hour, 1 to 3 weeks earlier.
 - **Design system.** SVG only, drawn by `web/app.js` with no chart library, styled by the accent roles (a1 chrome, a2 data, a3 highlight). No colour may be the only way to tell two things apart. The kit's green phosphor palette rules out a red/green scale.
-- **Accessibility, as for the existing charts.** The SVG is focusable, arrow keys move through the data, a polite live readout announces the value, and a "Data table" disclosure under the chart lists every number.
+- **Accessibility, as for the existing charts.** The SVG is focusable, arrow keys move through the data, a polite live readout announces the value, a visible one-line text summary sits under the chart, and a "Data table" disclosure under the chart lists every number.
 - **Static mode.** Every new API endpoint gets a JSON file in `tracker/static.py` so the GitHub Pages copy works.
 
 ## 1. Strike-aligned chart
