@@ -379,3 +379,17 @@ html:not([data-mode="light"])[data-palette="term-phosphor"] { --term-muted: #8cc
 .spark-norm { stroke: var(--term-muted); stroke-dasharray: 3 3; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .spark-line { fill: none; stroke: var(--a2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 
+
+/* Verdict box on the live page */
+.verdict { margin: 10px var(--gutter) 0; padding: 8px 10px; border: 1px solid var(--term-line); background: var(--term-card); color: var(--term-ink); font-size: 10px; line-height: 1.6; letter-spacing: .04em; }
+.verdict b { color: var(--a1); }
+
+/* Visible text summary under charts */
+.chart-summary { margin: 4px var(--gutter) 0; color: var(--term-muted); font-size: 9px; line-height: 1.5; letter-spacing: .04em; }
+
+/* Mobile: keep tables scrollable with a sticky first column */
+@media (max-width: 640px) {
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .table { font-size: 9px; }
+  .table th:first-child, .table td:first-child { position: sticky; left: 0; background: var(--term-bg); z-index: 1; }
+}

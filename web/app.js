@@ -297,6 +297,7 @@ function chart(el, readout, lines, opts) {
         <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
         <button type="button" data-zoom="all" aria-label="Show the whole period">ALL</button></span></div>` : ''}
     <div class="chart-main"><svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" tabindex="0"${H !== 170 ? ` style="height:${H}px"` : ''}></svg></div>
+    <p class="chart-summary" aria-live="polite"></p>
     ${zoomable ? `<svg class="chart-overview" viewBox="0 0 ${W} ${OV_H}" aria-hidden="true"></svg>` : ''}
     ${share?.caption ? `<p class="note chart-caption">${esc(share.caption)} Source: ${esc(share.sources || 'IODA · CLOUDFLARE RADAR · REDDIT · BLUESKY')}.</p>` : ''}
     <div class="chart-tools"><details class="data-table"><summary>Show data as a table${lines[0].points.length > 120 ? ' · daily means' : ''}</summary><div class="table-wrap"></div></details>
@@ -386,6 +387,8 @@ function chart(el, readout, lines, opts) {
     const bandText = band ? ` Shaded band: ${(band.label || 'normal range').toLowerCase()}, ${tick(band.lo)} to ${tick(band.hi)}.` : '';
     const envText = envelope ? ` Shaded area: ${(envelope.label || 'normal range').toLowerCase()}.` : '';
     svg.setAttribute('aria-label', `Chart, ${axisTitle}, ${xStamp(start)} to ${xStamp(end)}. ${summary}.${bandText}${envText} Left and right arrow keys read values, plus and minus zoom; the data table below lists every value.`);
+    const chartSummary = el.querySelector('.chart-summary');
+    if (chartSummary) chartSummary.textContent = `${summary}.${bandText}${envText}`.replace(/\\s+/g, ' ').trim();
 
     svg.innerHTML = `<clipPath id="clip-${id}"><rect x="${L}" y="0" width="${W - L - R}" height="${H}"/></clipPath>
       ${yTicks.map((v) => `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>
@@ -1239,8 +1242,15 @@ const views = {
     const cov = snap.coverage;
     const ticks = cov == null ? '········' : '|'.repeat(Math.round(cov * 8)).padEnd(8, '·');
     const stale = snap.series.filter((s) => !s.fresh && !snap.runs.find((r) => r.platform === s.platform && (r.error || '').startsWith('not configured')));
+    const right = groups.find((g) => g.tag === 'political-right');
+    const ctrl = groups.find((g) => g.tag === 'control');
+    const modeName = { ref: 'pre-strike level', '7d': 'last 7 days', event: 'strike windows' }[state.compare];
+    const verdict = ref ? `<div class="verdict" role="note"><b>VERDICT (LATEST DATA):</b> ${esc(ref.label)} at ${share == null ? 'NO RECENT DATA' : Math.round(share) + '% of pre-strike level'}. ` +
+      `Right-wing group median ${right && right[mode.field] == null ? 'no data' : pct(right && right[mode.field])} vs non-political control ${ctrl && ctrl[mode.field] == null ? 'no data' : pct(ctrl && ctrl[mode.field])} (${modeName}). ` +
+      `A drop that also appears in the non-political group is not evidence of bot removal.</div>` : '';
 
     view.innerHTML = `${hero}
+      ${verdict}
       ${analysisBlocks(snap.reference, 45)}
       <div class="chips" style="margin-top:14px" role="list" aria-label="Source status">${chips}</div>
       <h2 class="sect">Infrastructure · latest value</h2>
